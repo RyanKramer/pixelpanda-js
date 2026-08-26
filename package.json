@@ -1,0 +1,52 @@
+{
+  "name": "pixelpanda",
+  "version": "0.1.0",
+  "description": "Official JavaScript/TypeScript SDK for the PixelPanda API — AI background removal, upscaling, enhancement, product photography, ad packs and UGC video",
+  "keywords": [
+    "pixelpanda",
+    "ai",
+    "image",
+    "background-removal",
+    "upscale",
+    "image-enhancement",
+    "product-photos",
+    "ugc-video",
+    "sdk"
+  ],
+  "homepage": "https://pixelpanda.ai/integrations/node-sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RyanKramer/pixelpanda-js.git"
+  },
+  "license": "MIT",
+  "author": "PixelPanda <ryan@pixelpanda.ai>",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "test": "node tests/smoke.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^26.3.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0"
+  }
+}
