@@ -1,5 +1,10 @@
 # PixelPanda JavaScript SDK
 
+[![npm](https://img.shields.io/npm/v/pixelpanda?color=cb3837&logo=npm)](https://www.npmjs.com/package/pixelpanda)
+[![npm downloads](https://img.shields.io/npm/dm/pixelpanda?color=cb3837)](https://www.npmjs.com/package/pixelpanda)
+[![provenance](https://img.shields.io/badge/provenance-SLSA-2ea44f)](https://www.npmjs.com/package/pixelpanda#provenance)
+[![license](https://img.shields.io/npm/l/pixelpanda?color=blue)](./LICENSE)
+
 Official JavaScript/TypeScript client for the [PixelPanda](https://pixelpanda.ai) API —
 AI image processing from code: background removal, print-resolution upscaling, photo
 enhancement, prompt-based editing, reverse-prompting, AI product photography, complete
@@ -73,6 +78,14 @@ API failures throw `PixelPandaError` with `statusCode` and `detail`
 Sign up free at [pixelpanda.ai](https://pixelpanda.ai) and copy the key from your
 profile. Docs: [pixelpanda.ai/developers](https://pixelpanda.ai/developers) ·
 More integrations: [pixelpanda.ai/integrations](https://pixelpanda.ai/integrations)
+
+## Also available
+
+- **Python:** [`pip install pixelpanda`](https://pypi.org/project/pixelpanda/) · [source](https://github.com/RyanKramer/pixelpanda-python)
+- **MCP server** for Claude & Cursor: [pixelpanda-mcp](https://github.com/RyanKramer/pixelpanda-mcp)
+- **No-code:** [Zapier](https://pixelpanda.ai/integrations/zapier) · [Make](https://pixelpanda.ai/integrations/make) · [n8n](https://pixelpanda.ai/integrations/n8n)
+- **Print workflows:** [Fiery JobFlow](https://pixelpanda.ai/integrations/fiery-jobflow) · Enfocus Switch
+- All surfaces: [pixelpanda.ai/integrations](https://pixelpanda.ai/integrations)
 
 ## License
 
