@@ -1,7 +1,7 @@
 {
   "name": "pixelpanda",
-  "version": "0.1.0",
-  "description": "Official JavaScript/TypeScript SDK for the PixelPanda API — AI background removal, upscaling, enhancement, product photography, ad packs and UGC video",
+  "version": "0.1.1",
+  "description": "Official JavaScript/TypeScript SDK for the PixelPanda API \u2014 AI background removal, upscaling, enhancement, product photography, ad packs and UGC video",
   "keywords": [
     "pixelpanda",
     "ai",
